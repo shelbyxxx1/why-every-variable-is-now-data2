@@ -1,0 +1,4 @@
+submission: 01a25506-371a-7311-a433-81f3904007fa
+competition: u-neon-autonomous-why-every-variable-is-now-data2-the-04fd55ff
+submitted: 2026-12-08 WIB
+stage: scored, checks pass
